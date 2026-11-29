@@ -8,7 +8,7 @@ public class Drink extends Product{
 
     public Drink(String name, String size, String flavor) {
         super(name);
-        this.size= size;
+        this.size = size;
     }
 
     @Override

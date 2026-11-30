@@ -28,7 +28,6 @@ public class GarlicKnots extends Product {
             price = prices.get(index);
         }
 
-
         return price;
     }
     public String getSize() {

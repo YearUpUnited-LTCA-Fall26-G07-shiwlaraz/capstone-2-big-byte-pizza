@@ -42,7 +42,6 @@ public class Pizza extends Product{
         this.sides = sides;
     }
 
-
     public Pizza(String name) {
         super(name);
     }
@@ -69,10 +68,6 @@ public class Pizza extends Product{
         return stuffedCrust;
     }
 
-    public void addTopping(Topping topping) {
-        toppings.add(topping);
-
-    }
 
     @Override
     public double getPrice() {
@@ -82,6 +77,26 @@ public class Pizza extends Product{
 
         List<Double> pizzaPrices = List.of(
                 7.99, 10.99, 13.99, 16.99
+        );
+        List<String> sidesList = List.of(
+                "Garlic Bread", "Cheesy Bread", "Breadsticks", "Mozzarella Sticks",
+                "French Fries", "Cheese Fries", "Onion Rings", "Buffalo Wings", "BBQ Wings",
+                "Boneless Wings", "Chicken Nuggets", "Chicken Tenders", "Jalapeno Poppers", "Potato Wedges",
+                "Caesar Salad", "Garden Salad", "Mac and Cheese", "Fried Mushrooms", "Meatballs"
+        );
+        List<Double> sidesPrices = List.of(3.99, 5.99, 4.49, 6.99, 3.99, 5.99, 4.99, 8.99,
+                8.99, 7.99, 5.99, 7.99, 5.99, 4.49, 5.49, 4.99, 5.99, 5.49, 6.99
+        );
+
+
+        List<String> toppingsList = List.of(
+                "Pepperoni", "Sausage", "Bacon", "Ham", "Chicken", "Ground Beef", "Salami",
+                "Mozzarella", "Cheddar", "Parmesan", "Provolone", "Feta", "Mushrooms", "Onions", "Green Peppers",
+                "Black Olives", "Jalapenos", "Pineapple", "Spinach", "Tomatoes", "Banana Peppers", "Broccoli", "Garlic", "Red Onions"
+        );
+        List<Double> toppingsPrices = List.of(
+                1.50, 1.50, 1.75, 1.50, 1.75, 1.50, 1.50, 1.00, 1.00, 1.00, 1.00, 1.25,
+                0.75, 0.75, 0.75, 0.75, 0.75, 0.75, 0.75, 0.75, 0.75, 0.75, 0.75, 0.75
         );
 
         double price = 0;
@@ -96,10 +111,24 @@ public class Pizza extends Product{
                 if (sauces.size() > 1) {
                     price += (sauces.size() - 1) * 0.50 ;
                 }
-
-                break;
              }
 
+        }
+        for (int j = 0; j < sides.size(); j++) {
+            String sideName = sides.get(j);
+
+            if (sidesList.contains(sideName)) {
+                int sideIndex = sidesList.indexOf(sideName);
+                price += sidesPrices.get(sideIndex);
+            }
+        }
+        for (int k = 0; k < toppings.size(); k++) {
+            String toppingName = toppings.get(k).getName();
+
+            if (toppingsList.contains(toppingName)) {
+                int toppingIndex = toppingsList.indexOf(toppingName);
+                price += toppingsPrices.get(toppingIndex);
+            }
         }
 
         return price ;
@@ -107,5 +136,10 @@ public class Pizza extends Product{
     public void addSauce(String sauce) {
         sauces.add(sauce);
     }
-
+    public void addSide(String side) {
+        sides.add(side);
+    }
+    public void addTopping(Topping topping) {
+        toppings.add(topping);
+    }
 }

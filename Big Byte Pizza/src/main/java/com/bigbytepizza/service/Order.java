@@ -29,8 +29,9 @@ public class Order {
     }
     public double getTotalPrice () {
         double total = 0;
+
         for (Product prod : products) {
-            total =+prod.getPrice();
+            total += prod.getPrice();
         }
         return total;
     }

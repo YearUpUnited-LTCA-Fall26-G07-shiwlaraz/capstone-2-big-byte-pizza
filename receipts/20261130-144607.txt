@@ -1,0 +1,27 @@
+
+========================================
+            BIG BYTE PIZZA
+        Big Flavor. Every Byte.
+========================================
+Order #: 20261130144607
+Date: 11/30/2026
+Time: 02:46 PM
+Order Type: TAKEOUT
+----------------------------------------
+ITEM                               PRICE
+----------------------------------------
+1 x Pepperoni                     $13.99
+    Size: 12 inches
+    Crust: thin
+    Stuffed Crust: No
+    Toppings:
+----------------------------------------
+Subtotal                           $7.50
+Sales Tax (6%)                     $0.45
+----------------------------------------
+TOTAL                              $7.95
+========================================
+       THANK YOU FOR YOUR ORDER!
+     Fresh Pizza. Fresh Ingredients.
+          Please Visit Us Again!
+========================================

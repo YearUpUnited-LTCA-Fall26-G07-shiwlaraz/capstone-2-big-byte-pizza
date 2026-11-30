@@ -19,7 +19,6 @@ public class GarlicKnots extends Product {
         List<String> sizes = List.of(
                 "small", "medium", "large", "extra large"
         );
-
         List<Double> prices = List.of(
                 3.99, 5.99, 6.99, 9.99
         );
@@ -29,9 +28,7 @@ public class GarlicKnots extends Product {
         if (sizes.stream().anyMatch(n -> n.equalsIgnoreCase(size))) {
 
             int index = sizes.indexOf(this.size.toLowerCase(Locale.ROOT));
-
             price = prices.get(index);
-
             if (quantity >= 1) {
             price = price * quantity;
             } else {

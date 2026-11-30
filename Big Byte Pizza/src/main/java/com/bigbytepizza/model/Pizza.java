@@ -142,4 +142,16 @@ public class Pizza extends Product{
     public void addTopping(Topping topping) {
         toppings.add(topping);
     }
+
+    @Override
+    public String toString() {
+        return "Pizza{" +
+                "size=" + size +
+                ", crust='" + crust + '\'' +
+                ", stuffedCrust=" + stuffedCrust +
+                ", toppings=" + toppings +
+                ", sauces=" + sauces +
+                ", sides=" + sides +
+                '}';
+    }
 }

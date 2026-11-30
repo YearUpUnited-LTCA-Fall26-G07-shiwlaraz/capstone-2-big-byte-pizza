@@ -6,13 +6,16 @@ import java.util.Locale;
 public class GarlicKnots extends Product {
 
     private String size;
-    public GarlicKnots(String name, String size) {
+    private int quantity;
+    public GarlicKnots(String name, String size, int quantity) {
         super(name);
         this.size = size;
+        this.quantity = quantity;
     }
 
     @Override
     public double getPrice() {
+
         List<String> sizes = List.of(
                 "small", "medium", "large", "extra large"
         );
@@ -24,10 +27,17 @@ public class GarlicKnots extends Product {
         double price = 0;
 
         if (sizes.stream().anyMatch(n -> n.equalsIgnoreCase(size))) {
-            int index = sizes.indexOf(this.size.toLowerCase());
-            price = prices.get(index);
-        }
 
+            int index = sizes.indexOf(this.size.toLowerCase(Locale.ROOT));
+
+            price = prices.get(index);
+
+            if (quantity >= 1) {
+            price = price * quantity;
+            } else {
+                price = 0;
+            }
+        }
         return price;
     }
     public String getSize() {
@@ -36,5 +46,13 @@ public class GarlicKnots extends Product {
 
     public void setSize(String size) {
         this.size = size;
+    }
+
+    public int getQuantity() {
+        return quantity;
+    }
+
+    public void setQuantity(int quantity) {
+        this.quantity = quantity;
     }
 }

@@ -5,12 +5,13 @@ import java.util.Locale;
 
 public class Drink extends Product{
     private String size;
+    private int quantity;
 
-    public Drink(String name, String size, String flavor) {
+    public Drink(String name, String size, int quantity) {
         super(name);
         this.size = size;
+        this.quantity = quantity;
     }
-
     @Override
     public double getPrice() {
         List<String> drinkNames = List.of(
@@ -40,6 +41,11 @@ public class Drink extends Product{
                     price += 0.50;
                 }
             }
+            if (quantity >= 1) {
+                price = price * quantity;
+            }else {
+                price = 0.00;
+            }
         }
         return price;
     }
@@ -48,10 +54,14 @@ public class Drink extends Product{
         return size;
     }
 
-
     public void setSize(String size) {
         this.size = size;
     }
-
+    public int getQuantity() {
+        return quantity;
+    }
+    public void setQuantity(int quantity) {
+        this.quantity = quantity;
+    }
 }
 

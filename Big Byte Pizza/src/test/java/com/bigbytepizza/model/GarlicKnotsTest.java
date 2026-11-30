@@ -8,25 +8,31 @@ import static org.junit.jupiter.api.Assertions.*;
 class GarlicKnotsTest {
     @Test
     void smallKnotsPrice() {
-        GarlicKnots knots = new GarlicKnots("", "small");
-        assertEquals(3.99, knots.getPrice(), 0.001);
+        GarlicKnots knots = new GarlicKnots("GarlicKnots", "small", 3);
+        assertEquals(11.97, knots.getPrice(), 0.001);
     }
 
     @Test
     void mediumKnotsPrice() {
-        GarlicKnots knots = new GarlicKnots("", "medium");
-        assertEquals( 5.99, knots.getPrice(),0.001);
+        GarlicKnots knots = new GarlicKnots("GarlicKnots", "medium", 1);
+        assertEquals(5.99, knots.getPrice(), 0.001);
     }
 
     @Test
-    void largeKnotsPrice () {
-        GarlicKnots knots = new GarlicKnots("", "large");
+    void largeKnotsPrice() {
+        GarlicKnots knots = new GarlicKnots("GarlicKnots", "large", 1);
         assertEquals(6.99, knots.getPrice(), 0.001);
     }
+
     @Test
     void extraLargeKnotsPrice() {
-        GarlicKnots knots = new GarlicKnots("", "extra large");
+        GarlicKnots knots = new GarlicKnots("GarlicKnots", "extra large", 1);
         assertEquals(9.99, knots.getPrice(), 0.001);
+    }
+    @Test ///Price Without quantity should return 0.00
+    void PriceWithOutQuantity() {
+        GarlicKnots knots = new GarlicKnots("GarlicKnots", "extra large", 0);
+        assertEquals(0.00, knots.getPrice(), 0.001);
     }
 
 

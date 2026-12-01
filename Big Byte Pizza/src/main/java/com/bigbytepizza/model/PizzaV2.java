@@ -112,6 +112,9 @@ public class PizzaV2 extends Product {
             return price;
         }
     }
+    public void addTopping(Topping topping) {
+        toppings.add(topping);
+    }
 
 
     public PizzaV2(String name, PizzaSize size,

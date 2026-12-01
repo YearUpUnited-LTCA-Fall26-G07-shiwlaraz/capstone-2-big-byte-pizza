@@ -110,8 +110,8 @@ public class Receipt {
                     String.format("$%.2f", product.getPrice())));
 
 
-            if (product instanceof Pizza) {
-                Pizza pizza = (Pizza) product;
+            if (product instanceof PizzaV2) {
+                PizzaV2 pizza = (PizzaV2) product;
 
                 receipt.append("    Size: ")
                         .append(pizza.getSize()).append(" inches\n");
@@ -125,7 +125,7 @@ public class Receipt {
 
                 receipt.append("    Toppings:\n");
 
-                for (Topping topping : pizza.getToppings()) {
+                for (PizzaV2.Topping topping : pizza.getToppings()) {
                     receipt.append("      - ")
                             .append(topping.getName()).append("\n");
                 }

@@ -21,6 +21,11 @@ class PizzaV2Test {
 
     }
     @Test
-    void getPriceMethodWithDrink()
+    void getPriceMethodWithDrink() {
+        PizzaV2 piz = new PizzaV2("Pepperoni", PizzaSize.EXTRA_LARGE, "Thin", false);
+        piz.addTopping(PizzaV2.Topping.SAUSAGE);
+        assertEquals(16.99 + 1.50 , piz.getPrice(), 0.001);
+
+    }
 
 }

@@ -20,7 +20,7 @@ public class Main {
         Pizza piz = new Pizza("Pepperoni", 14, "thin", false);
         Pizza piz1 = new Pizza("Pepperoni", 12, "thin", false);
         GarlicKnots knots = new GarlicKnots("GarlicKnots", "small", 1);
-        Drink drink = new Drink("Coca-cola", "small", 5);
+        Drink drink = new Drink("Sprite", "small", 5);
         ord.addProduct(piz1);
         ord.addProduct(piz);
         ord.addProduct(knots);

@@ -88,5 +88,15 @@ public class MainFrame extends JFrame {
         add(centerPanel, BorderLayout.CENTER);
         setVisible(true);
 
+        knotsButton.addActionListener( e ->{
+            contentPanel.removeAll();
+            contentPanel.add(
+                    new GarlicKnotsPanel(order, orderPanel),
+                    BorderLayout.NORTH
+            );
+            contentPanel.revalidate();
+            contentPanel.repaint();
+        });
+
     }
 }

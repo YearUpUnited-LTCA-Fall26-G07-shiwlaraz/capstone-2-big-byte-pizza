@@ -1,0 +1,36 @@
+
+========================================
+            BIG BYTE PIZZA
+        Big Flavor. Every Byte.
+========================================
+Order #: 20261202153527
+Date: 12/02/2026
+Time: 03:35 PM
+Order Type: TAKEOUT
+----------------------------------------
+ITEM                               PRICE
+----------------------------------------
+1 x Custom Pizza                   $9.99
+    Size: SMALL inches
+    Crust: Thin
+    Stuffed Crust: No
+    Toppings:
+      - Cheddar
+      - Parmesan
+1 x Custom Pizza                   $9.99
+    Size: SMALL inches
+    Crust: Thin
+    Stuffed Crust: No
+    Toppings:
+      - Cheddar
+      - Parmesan
+----------------------------------------
+Subtotal                          $19.98
+Sales Tax (6%)                     $1.20
+----------------------------------------
+TOTAL                             $21.18
+========================================
+       THANK YOU FOR YOUR ORDER!
+     Fresh Pizza. Fresh Ingredients.
+          Please Visit Us Again!
+========================================

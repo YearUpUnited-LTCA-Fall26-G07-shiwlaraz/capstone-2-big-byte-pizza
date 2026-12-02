@@ -63,16 +63,11 @@ public class Receipt {
         double tax = subtotal * 0.06;
         double total = subtotal + tax;
 
-        receipt.append(YELLOW)
-                .append("\n" + "========================================\n")
-                .append(RESET);
-        receipt.append(RED).append(BOLD)
-                .append("            BIG BYTE PIZZA\n").append(RESET);
-        receipt.append(YELLOW).
-                append("        Big Flavor. Every Byte.\n").append(RESET);
-        receipt.append(YELLOW)
-                .append("========================================\n")
-                .append(RESET);
+        receipt.append("\n" + "========================================\n");
+        receipt.append("            BIG BYTE PIZZA\n");
+        receipt.append("        Big Flavor. Every Byte.\n");
+        receipt.append("========================================\n");
+
 
         receipt.append("Order #: ")
                 .append(order.getLocalDateTime().format(

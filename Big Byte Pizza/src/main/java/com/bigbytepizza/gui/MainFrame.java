@@ -50,9 +50,7 @@ public class MainFrame extends JFrame {
             button.setForeground(Color.WHITE);
             button.setFocusPainted(false);
         }
-
         checkoutButton.setBackground(new Color(21, 128, 61));
-
         navigationPanel.add(pizzaButton);
         navigationPanel.add(drinkButton);
         navigationPanel.add(knotsButton);
@@ -95,14 +93,11 @@ public class MainFrame extends JFrame {
         });
 
         drinkButton.addActionListener(e -> {
-
             contentPanel.removeAll();
-
             contentPanel.add(
                     new DrinkPanel(order, orderPanel),
                     BorderLayout.NORTH
             );
-
             contentPanel.revalidate();
             contentPanel.repaint();
         });

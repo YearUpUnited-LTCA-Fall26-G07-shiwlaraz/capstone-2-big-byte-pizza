@@ -10,6 +10,7 @@ public class PizzaV2 extends Product {
     private boolean stuffedCrust;
     private ArrayList<Side> sides = new ArrayList<>();
     private ArrayList<Topping> toppings = new ArrayList<>();
+    private ArrayList<Sauce> sauces = new ArrayList<>();
 
     public enum PizzaSize {
 
@@ -112,6 +113,26 @@ public class PizzaV2 extends Product {
             return price;
         }
     }
+
+    public enum Sauce{
+        TOMATO,
+        BBQ,
+        GARLIC,
+        ALFREDO,
+        BUFFALO,
+        RANCH,
+        PESTO,
+        MARINARA
+
+
+    }
+    public void addSauce(Sauce sauce) {
+        sauces.add(sauce);
+    }
+
+    public ArrayList<Sauce> getSauces() {
+        return sauces;
+    }
     public void addTopping(Topping topping) {
         toppings.add(topping);
     }
@@ -179,6 +200,10 @@ public class PizzaV2 extends Product {
         }
         for (int j = 0; j < toppings.size(); j++)
             price += toppings.get(j).getPrice();
+
+        if (sauces.size() > 1) {
+            price += (sauces.size() - 1) * 0.50;
+        }
 
         return price;
     }

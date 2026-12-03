@@ -35,5 +35,9 @@ public class Order {
         }
         return total;
     }
+    public void clearOrder() {
+        products.clear();
+        localDateTime = LocalDateTime.now();
+    }
 
 }

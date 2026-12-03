@@ -34,7 +34,6 @@ public class UserInterface {
                     break;
             }
         }
-
     }
     public void startNewOrder() {
         System.out.println(RED + "\n================================" + RESET);
@@ -50,7 +49,6 @@ public class UserInterface {
         System.out.println(RED + "[0]" + WHITE + " Cancel Order" + RESET);
 
         System.out.println(RED + "================================" + RESET);
-
         int choice = Console.promptForInt(
                 YELLOW + "Enter your choice (0-6): " + RESET
         );
@@ -59,8 +57,40 @@ public class UserInterface {
                 addPizza();
         }
     }
+    public enum PizzaName {
+        CHEESE, PEPPERONI, MARGHERITA, HAWAIIAN,
+        MEAT_LOVERS, BBQ_CHICKEN, BUFFALO_CHICKEN, VEGGIE_LOVERS,
+        SUPREME, FOUR_CHEESE, BIG_BYTE_SPECIAL, CUSTOM
+    }
+    public enum Crust {
+        THIN, THICK, HAND_TOSSED, PAN, GLUTEN_FREE
+    }
     public void addPizza() {
+        System.out.println("\n----- PIZZA MENU -----");
 
+        PizzaName[] pizzas = PizzaName.values();
+        for (int i = 0; i < pizzas.length; i++) {
+            System.out.println((i + 1) + ". " + pizzas[i]);
+        }
+        int choice = Console.promptForInt("Select your pizza");
+        if (choice < 1 || choice > pizzas.length) {
+            System.out.println("Invalid Selection");
+            return;
+        }
+        PizzaName name = pizzas[choice - 1];
+        System.out.println("Selected pizza: " + name);
 
+        System.out.println("\n----- Crust MENU -----");
+        Crust[] crusts =  Crust.values();
+        for (int i= 1; i < crusts.length; i++) {
+            System.out.print((i + 1) + ". " + crusts);
+        }
+        int crustChoice = Console.promptForInt("Select your crust");
+        if (choice < 1 || crustChoice > crusts.length) {
+            System.out.println("Invalid Selection");
+            return;
+        }
+        Crust crust = crusts[crustChoice -1];
+        System.out.println("Selected crust: " + crust);
     }
 }

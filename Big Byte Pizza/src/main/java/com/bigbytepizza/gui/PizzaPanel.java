@@ -1,7 +1,6 @@
 package com.bigbytepizza.gui;
 
 import com.bigbytepizza.model.Pizza;
-import com.bigbytepizza.model.PizzaV2;
 import com.bigbytepizza.service.Order;
 
 import javax.swing.*;
@@ -26,7 +25,7 @@ public class PizzaPanel extends JPanel {
         JTextField nameField = new JTextField("Custom Pizza");
 
         JLabel sizeLabel = new JLabel("Pizza Size");
-        JComboBox<PizzaV2.PizzaSize> sizeBox = new JComboBox<>(PizzaV2.PizzaSize.values());
+        JComboBox<Pizza.PizzaSize> sizeBox = new JComboBox<>(Pizza.PizzaSize.values());
 
         JLabel crustLabel = new JLabel("Crust");
         String[] crusts = {"Thin", "Thick", "Hand Toasted"};
@@ -41,7 +40,7 @@ public class PizzaPanel extends JPanel {
                 new GridLayout(0, 2, 5, 5)
         );
 
-        PizzaV2.Topping[] toppings = PizzaV2.Topping.values();
+        Pizza.Topping[] toppings = Pizza.Topping.values();
 
         JCheckBox[] toppingBoxes = new JCheckBox[toppings.length];
 
@@ -60,7 +59,7 @@ public class PizzaPanel extends JPanel {
         JPanel sidesPanel = new JPanel(
                 new GridLayout(0,2,5,5)
         );
-        PizzaV2.Side[] sides = PizzaV2.Side.values();
+        Pizza.Side[] sides = Pizza.Side.values();
         JCheckBox[] sideBoxes = new JCheckBox[sides.length];
 
         for (int i = 0; i < sides.length; i++) {
@@ -146,11 +145,11 @@ public class PizzaPanel extends JPanel {
         addButton.addActionListener(e -> {
             String name = nameField.getText();
 
-            PizzaV2.PizzaSize size = (PizzaV2.PizzaSize) sizeBox.getSelectedItem();
+            Pizza.PizzaSize size = (Pizza.PizzaSize) sizeBox.getSelectedItem();
             String crust = (String) crustBox.getSelectedItem();
             boolean stuffed = stuffedBox.isSelected();
 
-            PizzaV2 pizza = new PizzaV2(
+            Pizza pizza = new Pizza(
                     name, size, crust, stuffed
             );
             for (int i = 0; i < toppingBoxes.length; i++) {

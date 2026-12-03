@@ -4,8 +4,6 @@ import com.bigbytepizza.model.*;
 
 import java.io.*;
 import java.time.format.DateTimeFormatter;
-import com.bigbytepizza.model.Pizza;
-import com.bigbytepizza.model.Topping;
 
 public class Receipt {
     private static final String RESET = "\u001B[0m";
@@ -105,8 +103,8 @@ public class Receipt {
                     String.format("$%.2f", product.getPrice())));
 
 
-            if (product instanceof PizzaV2) {
-                PizzaV2 pizza = (PizzaV2) product;
+            if (product instanceof Pizza) {
+                Pizza pizza = (Pizza) product;
 
                 receipt.append("    Size: ")
                         .append(pizza.getSize()).append(" inches\n");
@@ -120,7 +118,7 @@ public class Receipt {
 
                 receipt.append("    Toppings:\n");
 
-                for (PizzaV2.Topping topping : pizza.getToppings()) {
+                for (Pizza.Topping topping : pizza.getToppings()) {
                     receipt.append("      - ")
                             .append(topping.getName()).append("\n");
                 }

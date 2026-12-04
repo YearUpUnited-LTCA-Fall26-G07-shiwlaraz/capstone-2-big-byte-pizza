@@ -1,4 +1,4 @@
-<mxfile host="drawio-plugin" modified="2026-12-04T13:55:49.304Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" etag="LOfNRjg_TUXJT7zG-g3p" version="22.1.22" type="embed" pages="3">
+<mxfile host="drawio-plugin" modified="2026-12-04T15:03:28.677Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" etag="25SQ0InTsrU1IUaXI5uv" version="22.1.22" type="embed" pages="3">
   <diagram name="Core Architecture" id="page0">
     <mxGraphModel dx="2203" dy="1494" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3579" pageHeight="1948" background="#081522" math="0" shadow="0">
       <root>
@@ -270,7 +270,7 @@
     </mxGraphModel>
   </diagram>
   <diagram name="Enum UML" id="page3">
-    <mxGraphModel dx="771" dy="523" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1939" pageHeight="1477" background="#081522" math="0" shadow="0">
+    <mxGraphModel dx="1542" dy="1046" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1939" pageHeight="1477" background="#081522" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />

@@ -68,9 +68,7 @@ class SignaturePizzaTest {
     @Test /// Vaggie Pizza has 1 sauce, It should return 1 when get size called.
     void veggieSauces() {
         SignaturePizza pizza = SignaturePizza.veggie();
-
         assertEquals(1, pizza.getSauces().size());
-
         assertTrue(pizza.getSauces().contains(Sauce.MARINARA));
     }
 }

@@ -14,7 +14,6 @@ class PizzaTest {
     void getPriceMethodTest() {
         Pizza piz = new Pizza("Custom Pizza",
                 PizzaSize.LARGE, Crust.THIN, false);
-
         assertEquals(16.50, piz.getPrice(), 0.001);
     }
 
@@ -22,7 +21,6 @@ class PizzaTest {
     void getPriceMethodWithSides() {
         Pizza piz = new Pizza("Custom Pizza",
                 PizzaSize.LARGE, Crust.THIN, false);
-
         piz.addSide(Side.RED_PEPPER);
         piz.addSide(Side.PARMESAN);
 

@@ -14,26 +14,19 @@ public class Receipt {
     }
 
     public void writeReceipt(Order order) {
-
         DateTimeFormatter formatter =
                 DateTimeFormatter.ofPattern("yyyyMMdd-HHmmss");
-
         String filename =
                 order.getLocalDateTime().format(formatter) + ".txt";
-
         File folder = new File("receipts");
         folder.mkdirs();
-
         try (BufferedWriter bw1 = new BufferedWriter(
                 new FileWriter("receipts/" + filename))) {
-
             bw1.write(generateReceipt(order));
-
         } catch (IOException e) {
             System.out.println("Error writing receipt: " + e.getMessage());
             return;
         }
-
         System.out.println("Receipt saved successfully!");
     }
 
@@ -126,11 +119,8 @@ public class Receipt {
                                 .append("\n");
                     }
                 }
-
                 if (!pizza.getExtraToppings().isEmpty()) {
-
                     receipt.append("    Extra Toppings:\n");
-
                     for (Topping topping : pizza.getExtraToppings()) {
                         receipt.append("      - ")
                                 .append(topping.getName())

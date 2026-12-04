@@ -215,7 +215,7 @@ public class Custom {
         }
         DrinkName name = drinks[choice - 1];
         System.out.println("Selected drink: " + name);
-        int quantity = Console.promptForInt("How many" + name + " you want?");
+        int quantity = Console.promptForInt("How many " + name + " you want?");
         if (quantity < 1) {
             System.out.println("Invalid Quantity");return;
         }

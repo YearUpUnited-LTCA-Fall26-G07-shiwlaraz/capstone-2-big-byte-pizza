@@ -1,6 +1,6 @@
-<mxfile host="drawio-plugin" modified="2026-12-04T02:59:29.076Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" version="22.1.22" etag="ZLUEfpB2AaZzTTBwzzd5" type="embed">
+<mxfile host="drawio-plugin" modified="2026-12-04T13:46:50.732Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" etag="tIZdY1Py7i7SW-OUmke8" version="22.1.22" type="embed">
   <diagram name="GUI UML" id="page2">
-    <mxGraphModel dx="327" dy="390" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1605" pageHeight="1096" background="#081522" math="0" shadow="0">
+    <mxGraphModel dx="1542" dy="1046" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1605" pageHeight="1096" background="#081522" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -27,9 +27,6 @@
         </mxCell>
         <mxCell id="Checkout" value="&lt;b style=&quot;font-size:16px;color:#42E8E0&quot;&gt;CheckoutPanel&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;- order: Order&lt;br&gt;- receipt: Receipt&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ refreshCheckout()" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#42E8E0;strokeWidth=2;fontColor=#E7F6FF;" parent="1" vertex="1">
           <mxGeometry x="1074.1989600000002" y="426.99792" width="248.30208" height="122.20416000000002" as="geometry" />
-        </mxCell>
-        <mxCell id="PizzaFrame" value="&lt;b style=&quot;font-size:16px;color:#42E8E0&quot;&gt;PizzaFrame (empty)&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#42E8E0;strokeWidth=2;fontColor=#E7F6FF;" parent="1" vertex="1">
-          <mxGeometry x="966.2989600000001" y="115.64979199999999" width="248.30208" height="75.400416" as="geometry" />
         </mxCell>
         <mxCell id="Order" value="&lt;b style=&quot;font-size:16px;color:#42E8E0&quot;&gt;Order&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;- products: ArrayList&lt;br&gt;- localDateTime: LocalDateTime&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ addProduct(product)&lt;br&gt;+ removeProduct(product)&lt;br&gt;+ getProducts(): ArrayList&lt;br&gt;+ getTotalPrice(): double&lt;br&gt;+ clearOrder()" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#42E8E0;strokeWidth=2;fontColor=#E7F6FF;" parent="1" vertex="1">
           <mxGeometry x="743.9989600000001" y="829.9994800000001" width="295.10208" height="211.90104" as="geometry" />

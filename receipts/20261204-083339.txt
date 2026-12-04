@@ -1,0 +1,33 @@
+
+========================================
+            BIG BYTE PIZZA
+        Big Flavors. Every Byte.
+========================================
+Order #: 20261204083339
+Date: 12/04/2026
+Time: 08:33 AM
+Order Type: TAKEOUT
+----------------------------------------
+ITEM                               PRICE
+----------------------------------------
+1 x Cheese Pizza                  $14.99
+    Size: 12 inches
+    Crust: Thin
+    Stuffed Crust: Yes
+    Sauces:
+      - Marinara
+      - Alfredo
+    Sides:
+      - Red Pepper
+      - Parmesan
+
+----------------------------------------
+Subtotal                          $14.99
+Sales Tax (6%)                     $0.90
+----------------------------------------
+TOTAL                             $15.89
+========================================
+       THANK YOU FOR YOUR ORDER!
+     Fresh Pizza. Fresh Ingredients.
+          Please Visit Us Again!
+========================================

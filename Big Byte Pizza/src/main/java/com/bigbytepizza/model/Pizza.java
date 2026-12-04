@@ -37,15 +37,12 @@ public class Pizza extends Product {
     public void setCrust(Crust crust) {
         this.crust = crust;
     }
-
     public boolean isStuffedCrust() {
         return stuffedCrust;
     }
-
     public void setStuffedCrust(boolean stuffedCrust) {
         this.stuffedCrust = stuffedCrust;
     }
-
     public ArrayList<Side> getSides() {
         return sides;
     }
@@ -105,6 +102,10 @@ public class Pizza extends Product {
         }
 
         return price;
+    }
+    public void removeTopping(Topping topping) {
+        toppings.remove(topping);
+        extraToppings.remove(topping);
     }
 }
 

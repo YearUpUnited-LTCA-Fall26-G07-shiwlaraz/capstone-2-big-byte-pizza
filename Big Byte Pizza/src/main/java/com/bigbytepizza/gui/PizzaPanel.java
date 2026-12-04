@@ -1,13 +1,16 @@
 package com.bigbytepizza.gui;
 
 import com.bigbytepizza.model.Pizza;
+import com.bigbytepizza.model.enums.*;
 import com.bigbytepizza.service.Order;
 
 import javax.swing.*;
 import java.awt.*;
 
 public class PizzaPanel extends JPanel {
+
     public PizzaPanel(Order order, OrderPanel orderPanel) {
+
         setLayout(new GridBagLayout());
 
         GridBagConstraints gbc = new GridBagConstraints();
@@ -16,23 +19,24 @@ public class PizzaPanel extends JPanel {
         gbc.fill = GridBagConstraints.HORIZONTAL;
         gbc.anchor = GridBagConstraints.WEST;
 
-
         setBackground(new Color(255, 239, 213));
 
         setBorder(BorderFactory.createEmptyBorder(
                 30, 30, 30, 30));
+
         JLabel nameLabel = new JLabel("Pizza Name:");
         JTextField nameField = new JTextField("Custom Pizza");
 
-        JLabel sizeLabel = new JLabel("Pizza Size");
-        JComboBox<Pizza.PizzaSize> sizeBox = new JComboBox<>(Pizza.PizzaSize.values());
+        JLabel sizeLabel = new JLabel("Pizza Size:");
+        JComboBox<PizzaSize> sizeBox =
+                new JComboBox<>(PizzaSize.values());
 
-        JLabel crustLabel = new JLabel("Crust");
-        String[] crusts = {"Thin", "Thick", "Hand Toasted"};
-        JComboBox<String> crustBox = new JComboBox<>(crusts);
+        JLabel crustLabel = new JLabel("Crust:");
+        JComboBox<Crust> crustBox =
+                new JComboBox<>(Crust.values());
 
         JLabel stuffedLabel = new JLabel("Stuffed Crust:");
-        JCheckBox stuffedBox = new JCheckBox("Yes");
+        JCheckBox stuffedBox = new JCheckBox("Yes (+$2.99)");
 
         JLabel toppingLabel = new JLabel("Toppings:");
 
@@ -40,49 +44,68 @@ public class PizzaPanel extends JPanel {
                 new GridLayout(0, 2, 5, 5)
         );
 
-        Pizza.Topping[] toppings = Pizza.Topping.values();
+        Topping[] toppings = Topping.values();
 
         JCheckBox[] toppingBoxes = new JCheckBox[toppings.length];
+        JCheckBox[] extraToppingBoxes = new JCheckBox[toppings.length];
 
         for (int i = 0; i < toppings.length; i++) {
+
             toppingBoxes[i] = new JCheckBox(
                     toppings[i].getName()
             );
 
+            extraToppingBoxes[i] = new JCheckBox("Extra");
+
             toppingsPanel.add(toppingBoxes[i]);
+            toppingsPanel.add(extraToppingBoxes[i]);
         }
 
         JScrollPane toppingsScroll = new JScrollPane(toppingsPanel);
-        toppingsScroll.setPreferredSize(new Dimension(300, 150));
+        toppingsScroll.setPreferredSize(new Dimension(300, 180));
 
-        JLabel sideLabel = new JLabel("Sides");
-        JPanel sidesPanel = new JPanel(
-                new GridLayout(0,2,5,5)
+        JLabel sauceLabel = new JLabel("Sauces:");
+
+        JPanel saucesPanel = new JPanel(
+                new GridLayout(0, 2, 5, 5)
         );
-        Pizza.Side[] sides = Pizza.Side.values();
+
+        Sauce[] sauces = Sauce.values();
+        JCheckBox[] sauceBoxes = new JCheckBox[sauces.length];
+
+        for (int i = 0; i < sauces.length; i++) {
+
+            sauceBoxes[i] = new JCheckBox(
+                    sauces[i].name().replace("_", " ")
+            );
+
+            saucesPanel.add(sauceBoxes[i]);
+        }
+
+        JLabel sideLabel = new JLabel("Sides:");
+
+        JPanel sidesPanel = new JPanel(
+                new GridLayout(0, 2, 5, 5)
+        );
+
+        Side[] sides = Side.values();
         JCheckBox[] sideBoxes = new JCheckBox[sides.length];
 
         for (int i = 0; i < sides.length; i++) {
-             sideBoxes[i] = new JCheckBox(
-                     sides[i].getName() + " - $" +
-                             String.format("%.2f", sides[i].getPrice())
-             );
+
+            sideBoxes[i] = new JCheckBox(
+                    sides[i].getName() + " - FREE"
+            );
+
             sidesPanel.add(sideBoxes[i]);
-
-
         }
-        JScrollPane sidesScroll = new JScrollPane(sidesPanel);
-        sidesScroll.setPreferredSize(new Dimension(300, 120));
-
 
         JButton addButton = new JButton("Add to Order");
+
         addButton.setBackground(new Color(153, 27, 27));
         addButton.setForeground(Color.WHITE);
         addButton.setFont(new Font("Arial", Font.BOLD, 18));
         addButton.setPreferredSize(new Dimension(200, 45));
-
-        addButton.setBackground(new Color(153, 27, 27));
-        addButton.setForeground(Color.WHITE);
 
         gbc.gridx = 0;
         gbc.gridy = 0;
@@ -132,38 +155,67 @@ public class PizzaPanel extends JPanel {
         gbc.gridx = 0;
         gbc.gridy = 5;
         gbc.weightx = 0;
+        add(sauceLabel, gbc);
+
+        gbc.gridx = 1;
+        gbc.weightx = 1;
+        add(saucesPanel, gbc);
+
+        gbc.gridx = 0;
+        gbc.gridy = 6;
+        gbc.weightx = 0;
         add(sideLabel, gbc);
 
         gbc.gridx = 1;
         gbc.weightx = 1;
-        add(sidesScroll, gbc);
+        add(sidesPanel, gbc);
 
         gbc.gridx = 1;
-        gbc.gridy = 6;
+        gbc.gridy = 7;
         add(addButton, gbc);
 
         addButton.addActionListener(e -> {
+
             String name = nameField.getText();
 
-            Pizza.PizzaSize size = (Pizza.PizzaSize) sizeBox.getSelectedItem();
-            String crust = (String) crustBox.getSelectedItem();
+            PizzaSize size =
+                    (PizzaSize) sizeBox.getSelectedItem();
+
+            Crust crust =
+                    (Crust) crustBox.getSelectedItem();
+
             boolean stuffed = stuffedBox.isSelected();
 
-            Pizza pizza = new Pizza(
-                    name, size, crust, stuffed
-            );
+            Pizza pizza = new Pizza(name, size, crust, stuffed);
+
             for (int i = 0; i < toppingBoxes.length; i++) {
+
                 if (toppingBoxes[i].isSelected()) {
                     pizza.addTopping(toppings[i]);
                 }
+
+                if (extraToppingBoxes[i].isSelected()) {
+                    pizza.addExtraTopping(toppings[i]);
+                }
             }
+
+            for (int i = 0; i < sauceBoxes.length; i++) {
+
+                if (sauceBoxes[i].isSelected()) {
+                    pizza.addSauce(sauces[i]);
+                }
+            }
+
             for (int i = 0; i < sideBoxes.length; i++) {
+
                 if (sideBoxes[i].isSelected()) {
                     pizza.addSide(sides[i]);
                 }
             }
+
             order.addProduct(pizza);
             orderPanel.refreshOrder();
+
             JOptionPane.showMessageDialog(this,
                     pizza.getName() + " added successfully!" +
                             "\nPizza Price: $" +
@@ -171,11 +223,6 @@ public class PizzaPanel extends JPanel {
                             "\nOrder Total: $" +
                             String.format("%.2f", order.getTotalPrice())
             );
-
         });
-
-
-
-
     }
 }

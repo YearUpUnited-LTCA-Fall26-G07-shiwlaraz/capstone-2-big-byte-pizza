@@ -27,16 +27,12 @@ public class Drink extends Product {
     public double getPrice() {
         double price = 0;
 
-        switch (size.toLowerCase()) {
-            case "small":
-                price = 2.00;
-                break;
-            case "medium":
-                price = 2.50;
-                break;
-            case "large":
-                price = 3.00;
-                break;
+        if (size.equalsIgnoreCase("small")) {
+            price = 2.00;
+        } else if (size.equalsIgnoreCase("medium")) {
+            price = 2.50;
+        } else if (size.equalsIgnoreCase("large")) {
+            price = 3.00;
         }
 
         return price * quantity;

@@ -1,103 +1,85 @@
 package com.bigbytepizza.gui;
 
-import com.bigbytepizza.model.Product;
+import com.bigbytepizza.model.*;
 import com.bigbytepizza.service.Order;
 
 import javax.swing.*;
 import java.awt.*;
 
 public class OrderPanel extends JPanel {
-    private final Order order;
-    private final JTextArea orderArea;
-    private final JLabel totalLabel;
+
+    private Order order;
+    private DefaultListModel<String> listModel;
+    private JList<String> orderList;
+    private JLabel totalLabel;
+
     public OrderPanel(Order order) {
+
         this.order = order;
 
         setLayout(new BorderLayout(10, 10));
-        setPreferredSize(new Dimension(300, 600));
-        setBackground(Color.WHITE);
+        setBackground(new Color(255, 239, 213));
 
         setBorder(BorderFactory.createEmptyBorder(
-                15, 15, 15, 15
+                20, 20, 20, 20
         ));
-        JLabel titleLabel = new JLabel(
-                "YOUR ORDER", SwingConstants.CENTER
+
+        JLabel titleLabel = new JLabel("Current Order");
+        titleLabel.setFont(new Font("Arial", Font.BOLD, 22));
+        titleLabel.setHorizontalAlignment(SwingConstants.CENTER);
+
+        listModel = new DefaultListModel<>();
+
+        orderList = new JList<>(listModel);
+        orderList.setFont(new Font("Arial", Font.PLAIN, 15));
+        orderList.setSelectionMode(
+                ListSelectionModel.SINGLE_SELECTION
         );
-        titleLabel.setFont(
-                new Font("Calibri", Font.BOLD, 24)
-        );
-        orderArea = new JTextArea();
-        orderArea.setEditable(false);
-        orderArea.setFont(
-                new Font("Monospaced", Font.PLAIN, 14)
-        );
+
+        JScrollPane scrollPane = new JScrollPane(orderList);
+
         totalLabel = new JLabel("Subtotal: $0.00");
-        totalLabel.setFont(
-                new Font("Calibri", Font.BOLD, 22)
-        );
-        JButton removeButton = new JButton("Remove Item");
+        totalLabel.setFont(new Font("Arial", Font.BOLD, 20));
+
+        JButton removeButton = new JButton("Remove Selected Item");
 
         removeButton.setBackground(new Color(153, 27, 27));
         removeButton.setForeground(Color.WHITE);
-        removeButton.setFont(
-                new Font("Arial", Font.BOLD, 16)
-        );
+        removeButton.setFont(new Font("Arial", Font.BOLD, 15));
+
         removeButton.addActionListener(e -> {
-            if (order.getProducts().isEmpty()) {
+
+            int selectedIndex = orderList.getSelectedIndex();
+
+            if (selectedIndex == -1) {
+
                 JOptionPane.showMessageDialog(
-                        this, "Your order is empty!"
+                        this,
+                        "Please select an item to remove."
                 );
-                return;
-            }
-            String[] productNames = new String[order.getProducts().size()];
 
-            for (int i = 0; i < productNames.length; i++) {
-                Product product = order.getProducts().get(i);
-                productNames[i] = (i + 1) + ". " +
-                        product.getName() + " - $" +
-                        String.format("%.2f", product.getPrice());
-            }
-            String selected = (String) JOptionPane.showInputDialog(
-                    this,
-                    "Select an item to remove:",
-                    "Remove Product",
-                    JOptionPane.QUESTION_MESSAGE,
-                    null,
-                    productNames,
-                    productNames[0]
-            );
+            } else {
 
-            if (selected != null) {
+                Product product = order.getProducts()
+                        .get(selectedIndex);
 
-                for (int i = 0; i < productNames.length; i++) {
-
-                    if (productNames[i].equals(selected)) {
-
-                        Product product =
-                                order.getProducts().get(i);
-
-                        order.removeProduct(product);
-
-                        break;
-                    }
-                }
+                order.removeProduct(product);
 
                 refreshOrder();
             }
         });
 
         JPanel bottomPanel = new JPanel(
-                new GridLayout(2, 1, 5, 5)
+                new GridLayout(2, 1, 10, 10)
         );
 
-        bottomPanel.setBackground(Color.WHITE);
+        bottomPanel.setBackground(new Color(255, 239, 213));
 
         bottomPanel.add(totalLabel);
         bottomPanel.add(removeButton);
 
-        // Add components
         add(titleLabel, BorderLayout.NORTH);
-        add(new JScrollPane(orderArea), BorderLayout.CENTER);
+        add(scrollPane, BorderLayout.CENTER);
         add(bottomPanel, BorderLayout.SOUTH);
 
         refreshOrder();
@@ -105,21 +87,49 @@ public class OrderPanel extends JPanel {
 
     public void refreshOrder() {
 
-        orderArea.setText("");
+        listModel.clear();
 
         for (Product product : order.getProducts()) {
 
-            orderArea.append(
-                    product.getName() + "\n" +
-                            String.format("$%.2f%n%n", product.getPrice())
-            );
+            String item = "";
+
+            if (product instanceof Pizza) {
+
+                Pizza pizza = (Pizza) product;
+
+                item = "1 x " + pizza.getName() +
+                        " (" + pizza.getSize().getSize() +
+                        " inches)";
+
+            } else if (product instanceof Drink) {
+
+                Drink drink = (Drink) product;
+
+                item = drink.getQuantity() + " x " +
+                        drink.getName() +
+                        " (" + drink.getSize() + ")";
+
+            } else if (product instanceof GarlicKnots) {
+
+                GarlicKnots knots = (GarlicKnots) product;
+
+                item = knots.getQuantity() + " x " +
+                        knots.getName();
+
+            } else {
+
+                item = product.getName();
+            }
+
+            item += " - $" +
+                    String.format("%.2f", product.getPrice());
+
+            listModel.addElement(item);
         }
 
         totalLabel.setText(
-                String.format(
-                        "Subtotal: $%.2f",
-                        order.getTotalPrice()
-                )
+                "Subtotal: $" +
+                        String.format("%.2f", order.getTotalPrice())
         );
     }
 }

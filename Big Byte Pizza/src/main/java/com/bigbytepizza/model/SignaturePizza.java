@@ -20,6 +20,7 @@ public class SignaturePizza extends Pizza {
         pizza.addTopping(Topping.MOZZARELLA);
         pizza.addTopping(Topping.TOMATOES);
         pizza.addTopping(Topping.BASIL);
+
         pizza.addSauce(Sauce.MARINARA);
         pizza.addSauce(Sauce.OLIVE_OIL);
         return pizza;
@@ -31,12 +32,12 @@ public class SignaturePizza extends Pizza {
                 PizzaSize.SMALL,
                 Crust.REGULAR,
                 false);
-
         pizza.addTopping(Topping.BELL_PEPPERS);
         pizza.addTopping(Topping.SPINACH);
         pizza.addTopping(Topping.OLIVES);
         pizza.addTopping(Topping.ONIONS);
         pizza.addTopping(Topping.MOZZARELLA);
+
         pizza.addSauce(Sauce.MARINARA);
 
         return pizza;

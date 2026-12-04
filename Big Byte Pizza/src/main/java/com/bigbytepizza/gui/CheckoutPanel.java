@@ -1,6 +1,5 @@
 package com.bigbytepizza.gui;
 
-import com.bigbytepizza.model.Product;
 import com.bigbytepizza.service.Order;
 import com.bigbytepizza.service.Receipt;
 
@@ -9,109 +8,135 @@ import java.awt.*;
 
 public class CheckoutPanel extends JPanel {
 
+    private Order order;
+    private OrderPanel orderPanel;
+    private Receipt receipt;
+    private JTextArea receiptArea;
+
     public CheckoutPanel(Order order, OrderPanel orderPanel) {
 
-        setLayout(new BorderLayout(10, 10));
+        this.order = order;
+        this.orderPanel = orderPanel;
+        this.receipt = new Receipt();
+
+        setLayout(new BorderLayout(15, 15));
         setBackground(new Color(255, 239, 213));
 
         setBorder(BorderFactory.createEmptyBorder(
                 20, 20, 20, 20
         ));
 
-        JLabel titleLabel = new JLabel(
-                "Checkout", SwingConstants.CENTER
-        );
+        JLabel titleLabel = new JLabel("Checkout");
+        titleLabel.setFont(new Font("Arial", Font.BOLD, 24));
+        titleLabel.setHorizontalAlignment(SwingConstants.CENTER);
 
-        titleLabel.setFont(new Font("Arial", Font.BOLD, 28));
+        receiptArea = new JTextArea();
+        receiptArea.setEditable(false);
+        receiptArea.setFont(new Font("Monospaced", Font.PLAIN, 14));
 
-        add(titleLabel, BorderLayout.NORTH);
+        JScrollPane scrollPane = new JScrollPane(receiptArea);
 
-        JTextArea summaryArea = new JTextArea();
-
-        summaryArea.setEditable(false);
-        summaryArea.setFont(new Font("Monospaced", Font.PLAIN, 16));
-
-        for (Product product : order.getProducts()) {
-            summaryArea.append(
-                    product.getName() + "\n" +
-                            String.format("$%.2f%n%n", product.getPrice())
-            );
-        }
-        add(new JScrollPane(summaryArea), BorderLayout.CENTER);
-
-        double subtotal = order.getTotalPrice();
-        double tax = subtotal * 0.06;
-        double total = subtotal + tax;
-
-        JLabel subtotalLabel = new JLabel(
-                String.format("Subtotal: $%.2f", subtotal)
-        );
-
-        JLabel taxLabel = new JLabel(
-                String.format("Sales Tax (6%%): $%.2f", tax)
-        );
-
-        JLabel totalLabel = new JLabel(
-                String.format("Total: $%.2f", total)
-        );
-        totalLabel.setFont(new Font("Arial", Font.BOLD, 24));
+        JButton refreshButton = new JButton("View Receipt");
         JButton placeOrderButton = new JButton("Place Order");
+        JButton cancelButton = new JButton("Cancel Order");
 
-        placeOrderButton.setBackground(new Color(21, 128, 61));
+        placeOrderButton.setBackground(new Color(34, 139, 34));
         placeOrderButton.setForeground(Color.WHITE);
-        placeOrderButton.setFont(new Font("Arial", Font.BOLD, 18));
+
+        cancelButton.setBackground(new Color(153, 27, 27));
+        cancelButton.setForeground(Color.WHITE);
+
+        refreshButton.setFont(new Font("Arial", Font.BOLD, 14));
+        placeOrderButton.setFont(new Font("Arial", Font.BOLD, 14));
+        cancelButton.setFont(new Font("Arial", Font.BOLD, 14));
+
+        refreshButton.addActionListener(e -> {
+            refreshCheckout();
+        });
 
         placeOrderButton.addActionListener(e -> {
 
             if (order.getProducts().isEmpty()) {
-                JOptionPane.showMessageDialog(this,
-                        "Your order is empty!");
-                return;
+
+                JOptionPane.showMessageDialog(
+                        this,
+                        "Your order is empty!"
+                );
+
+            } else {
+
+                int confirmation = JOptionPane.showConfirmDialog(
+                        this,
+                        "Would you like to confirm your order?",
+                        "Confirm Order",
+                        JOptionPane.YES_NO_OPTION
+                );
+
+                if (confirmation == JOptionPane.YES_OPTION) {
+
+                    receipt.writeReceipt(order);
+
+                    JOptionPane.showMessageDialog(
+                            this,
+                            "Thank you for ordering from Big Byte Pizza!"
+                    );
+
+                    order.clearOrder();
+                    orderPanel.refreshOrder();
+                    refreshCheckout();
+                }
             }
-
-            Receipt receipt = new Receipt();
-            String receiptText = receipt.generateReceipt(order);
-            receipt.writeReceipt(order);
-            JTextArea receiptArea = new JTextArea(receiptText);
-            receiptArea.setEditable(false);
-            receiptArea.setFont(
-                    new Font("Monospaced", Font.PLAIN, 14)
-            );
-
-            JScrollPane receiptScroll = new JScrollPane(receiptArea);
-
-            receiptScroll.setPreferredSize(new Dimension(500, 500));
-
-            JOptionPane.showMessageDialog(
-                    this,
-                    receiptScroll,
-                    "Big Byte Pizza - Receipt",
-                    JOptionPane.INFORMATION_MESSAGE
-            );
-            order.clearOrder();
-
-            orderPanel.refreshOrder();
-
-            summaryArea.setText("Order completed successfully!");
-
-            subtotalLabel.setText("Subtotal: $0.00");
-
-            taxLabel.setText("Sales Tax (6%): $0.00");
-
-            totalLabel.setText("Total: $0.00");
-
-            placeOrderButton.setEnabled(false);
         });
 
-        JPanel bottomPanel = new JPanel(
-                new GridLayout(4, 1, 5, 5)
-        );
-        bottomPanel.setBackground(new Color(255, 239, 213));
-        bottomPanel.add(subtotalLabel);
-        bottomPanel.add(taxLabel);
-        bottomPanel.add(totalLabel);
-        bottomPanel.add(placeOrderButton);
+        cancelButton.addActionListener(e -> {
 
-        add(bottomPanel, BorderLayout.SOUTH);
+            int confirmation = JOptionPane.showConfirmDialog(
+                    this,
+                    "Are you sure you want to cancel your order?",
+                    "Cancel Order",
+                    JOptionPane.YES_NO_OPTION
+            );
+
+            if (confirmation == JOptionPane.YES_OPTION) {
+
+                order.clearOrder();
+                orderPanel.refreshOrder();
+                refreshCheckout();
+
+                JOptionPane.showMessageDialog(
+                        this,
+                        "Order cancelled successfully."
+                );
+            }
+        });
+
+        JPanel buttonPanel = new JPanel(
+                new GridLayout(1, 3, 10, 10)
+        );
+
+        buttonPanel.setBackground(new Color(255, 239, 213));
+
+        buttonPanel.add(refreshButton);
+        buttonPanel.add(placeOrderButton);
+        buttonPanel.add(cancelButton);
+
+        add(titleLabel, BorderLayout.NORTH);
+        add(scrollPane, BorderLayout.CENTER);
+        add(buttonPanel, BorderLayout.SOUTH);
+
+        refreshCheckout();
+    }
+
+    public void refreshCheckout() {
+
+        if (order.getProducts().isEmpty()) {
+
+            receiptArea.setText("Your order is empty.");
+
+        } else {
+
+            receiptArea.setText(receipt.generateReceipt(order));
+            receiptArea.setCaretPosition(0);
+        }
     }
 }

@@ -32,75 +32,35 @@ public enum Topping {
         this.name = name;
         this.category = category;
     }
-
-    public String getName() {
-        return name;
-    }
-
-    public ToppingCategory getCategory() {
-        return category;
-    }
+    public String getName() {return name;}
+    public ToppingCategory getCategory() {return category;}
 
     public double getPrice(PizzaSize size) {
 
-        switch (category) {
-
-            case MEAT:
-                switch (size) {
-                    case SMALL:
-                        return 1.00;
-                    case MEDIUM:
-                        return 2.00;
-                    case LARGE:
-                        return 3.00;
-                }
-                break;
-
-            case CHEESE:
-                switch (size) {
-                    case SMALL:
-                        return 0.75;
-                    case MEDIUM:
-                        return 1.50;
-                    case LARGE:
-                        return 2.25;
-                }
-                break;
-
-            case REGULAR:
-                return 0.00;
+        if (category == ToppingCategory.MEAT) {
+            if (size == PizzaSize.SMALL) {return 1.00;}
+            else if (size == PizzaSize.MEDIUM) {return 2.00;}
+            else if (size == PizzaSize.LARGE) {return 3.00;}
+        } else if (category == ToppingCategory.CHEESE) {
+            if (size == PizzaSize.SMALL) {return 0.75;}
+            else if (size == PizzaSize.MEDIUM) {return 1.50;}
+            else if (size == PizzaSize.LARGE) {return 2.25;}
+        } else if (category == ToppingCategory.REGULAR) {
+            return 0.00;
         }
-
         return 0.00;
     }
 
     public double getExtraPrice(PizzaSize size) {
-
-        switch (category) {
-
-            case MEAT:
-                switch (size) {
-                    case SMALL:
-                        return 0.50;
-                    case MEDIUM:
-                        return 1.00;
-                    case LARGE:
-                        return 1.50;
-                }
-                break;
-            case CHEESE:
-                switch (size) {
-                    case SMALL:
-                        return 0.30;
-                    case MEDIUM:
-                        return 0.60;
-                    case LARGE:
-                        return 0.90;
-                }
-                break;
-            case REGULAR:
-                return 0.00;
-        }
+        if (category == ToppingCategory.MEAT) {
+            if (size == PizzaSize.SMALL) {return 0.50;}
+            else if (size == PizzaSize.MEDIUM) {return 1.00;}
+            else if (size == PizzaSize.LARGE) {return 1.50;}
+        } else if (category == ToppingCategory.CHEESE) {
+            if (size == PizzaSize.SMALL) {return 0.30;}
+            else if (size == PizzaSize.MEDIUM) {return 0.60;}
+            else if (size == PizzaSize.LARGE) {return 0.90;}
+        } else if (category == ToppingCategory.REGULAR) {return 0.00;}
         return 0.00;
     }
 }

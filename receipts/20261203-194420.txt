@@ -1,22 +1,25 @@
+
 ========================================
             BIG BYTE PIZZA
         Big Flavor. Every Byte.
 ========================================
-Order #: 20261130142033
-Date: 11/30/2026
-Time: 02:20 PM
+Order #: 20261203194420
+Date: 12/03/2026
+Time: 07:44 PM
 Order Type: TAKEOUT
 ----------------------------------------
 ITEM                               PRICE
 ----------------------------------------
-1 x Coca-cola                      $1.50
-    Size: small Size
-    Quantity: 1 Orders
+1 x CHEESE                        $14.99
+    Size: 12 inches
+    Crust: THIN
+    Stuffed Crust: Yes
+
 ----------------------------------------
-Subtotal                           $1.50
-Sales Tax (6%)                     $0.09
+Subtotal                          $14.99
+Sales Tax (6%)                     $0.90
 ----------------------------------------
-TOTAL                              $1.59
+TOTAL                             $15.89
 ========================================
        THANK YOU FOR YOUR ORDER!
      Fresh Pizza. Fresh Ingredients.

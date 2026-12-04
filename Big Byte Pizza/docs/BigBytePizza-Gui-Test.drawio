@@ -1,0 +1,104 @@
+<mxfile host="drawio-plugin" modified="2026-12-04T02:59:29.076Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" version="22.1.22" etag="ZLUEfpB2AaZzTTBwzzd5" type="embed">
+  <diagram name="GUI UML" id="page2">
+    <mxGraphModel dx="327" dy="390" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1605" pageHeight="1096" background="#081522" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="GuiMain" value="&lt;b style=&quot;font-size:16px;color:#42E8E0&quot;&gt;GuiMain&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ main(args)" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#42E8E0;strokeWidth=2;fontColor=#E7F6FF;" parent="1" vertex="1">
+          <mxGeometry x="665.99896" y="115.00020799999999" width="248.30208" height="76.699584" as="geometry" />
+        </mxCell>
+        <mxCell id="Frame" value="&lt;b style=&quot;font-size:16px;color:#42E8E0&quot;&gt;MainFrame&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;- order: Order" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#42E8E0;strokeWidth=2;fontColor=#E7F6FF;" parent="1" vertex="1">
+          <mxGeometry x="665.99896" y="271.00020800000004" width="248.30208" height="76.699584" as="geometry" />
+        </mxCell>
+        <mxCell id="PizzaPanel" value="&lt;b style=&quot;font-size:16px;color:#FFAB59&quot;&gt;PizzaPanel&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#FFAB59;strokeWidth=2;fontColor=#E7F6FF;" parent="1" vertex="1">
+          <mxGeometry x="70.99896000000001" y="701.9997920000001" width="248.30208" height="75.400416" as="geometry" />
+        </mxCell>
+        <mxCell id="DrinkPanel" value="&lt;b style=&quot;font-size:16px;color:#FFAB59&quot;&gt;DrinkPanel&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#FFAB59;strokeWidth=2;fontColor=#E7F6FF;" parent="1" vertex="1">
+          <mxGeometry x="358.99895999999995" y="599.9997920000001" width="248.30208" height="75.400416" as="geometry" />
+        </mxCell>
+        <mxCell id="KnotsPanel" value="&lt;b style=&quot;font-size:16px;color:#FFAB59&quot;&gt;GarlicKnotsPanel&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#FFAB59;strokeWidth=2;fontColor=#E7F6FF;" parent="1" vertex="1">
+          <mxGeometry x="217.99896000000007" y="395.99979200000007" width="248.30208" height="75.400416" as="geometry" />
+        </mxCell>
+        <mxCell id="SignaturePanel" value="&lt;b style=&quot;font-size:16px;color:#FFAB59&quot;&gt;SignaturePizzaPanel&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#FFAB59;strokeWidth=2;fontColor=#E7F6FF;" parent="1" vertex="1">
+          <mxGeometry x="665.99896" y="395.99979200000007" width="248.30208" height="75.400416" as="geometry" />
+        </mxCell>
+        <mxCell id="OrderPanel" value="&lt;b style=&quot;font-size:16px;color:#42E8E0&quot;&gt;OrderPanel&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;- order: Order&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ refreshOrder()" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#42E8E0;strokeWidth=2;fontColor=#E7F6FF;" parent="1" vertex="1">
+          <mxGeometry x="905.99896" y="640.1979200000001" width="248.30208" height="98.80416000000001" as="geometry" />
+        </mxCell>
+        <mxCell id="Checkout" value="&lt;b style=&quot;font-size:16px;color:#42E8E0&quot;&gt;CheckoutPanel&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;- order: Order&lt;br&gt;- receipt: Receipt&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ refreshCheckout()" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#42E8E0;strokeWidth=2;fontColor=#E7F6FF;" parent="1" vertex="1">
+          <mxGeometry x="1074.1989600000002" y="426.99792" width="248.30208" height="122.20416000000002" as="geometry" />
+        </mxCell>
+        <mxCell id="PizzaFrame" value="&lt;b style=&quot;font-size:16px;color:#42E8E0&quot;&gt;PizzaFrame (empty)&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#42E8E0;strokeWidth=2;fontColor=#E7F6FF;" parent="1" vertex="1">
+          <mxGeometry x="966.2989600000001" y="115.64979199999999" width="248.30208" height="75.400416" as="geometry" />
+        </mxCell>
+        <mxCell id="Order" value="&lt;b style=&quot;font-size:16px;color:#42E8E0&quot;&gt;Order&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;- products: ArrayList&lt;br&gt;- localDateTime: LocalDateTime&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ addProduct(product)&lt;br&gt;+ removeProduct(product)&lt;br&gt;+ getProducts(): ArrayList&lt;br&gt;+ getTotalPrice(): double&lt;br&gt;+ clearOrder()" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#42E8E0;strokeWidth=2;fontColor=#E7F6FF;" parent="1" vertex="1">
+          <mxGeometry x="743.9989600000001" y="829.9994800000001" width="295.10208" height="211.90104" as="geometry" />
+        </mxCell>
+        <mxCell id="Receipt" value="&lt;b style=&quot;font-size:16px;color:#42E8E0&quot;&gt;Receipt&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ showReceipt(order)&lt;br&gt;+ writeReceipt(order)&lt;br&gt;+ generateReceipt(order): String" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#42E8E0;strokeWidth=2;fontColor=#E7F6FF;" parent="1" vertex="1">
+          <mxGeometry x="1278.29896" y="628.49792" width="248.30208" height="122.20416000000002" as="geometry" />
+        </mxCell>
+        <mxCell id="e0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;" parent="1" source="Receipt" target="Order" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;" parent="1" source="GuiMain" target="Frame" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;" parent="1" source="Checkout" target="Receipt" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;" parent="1" source="Frame" target="Order" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;" parent="1" source="OrderPanel" target="Order" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;" parent="1" source="Checkout" target="Order" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;" parent="1" source="Checkout" target="OrderPanel" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;" parent="1" source="Frame" target="PizzaPanel" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;" parent="1" source="Frame" target="DrinkPanel" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;" parent="1" source="Frame" target="KnotsPanel" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;" parent="1" source="Frame" target="SignaturePanel" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;" parent="1" source="Frame" target="OrderPanel" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;" parent="1" source="Frame" target="Checkout" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;" parent="1" source="PizzaPanel" target="Order" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;" parent="1" source="DrinkPanel" target="Order" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;" parent="1" source="KnotsPanel" target="Order" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="342.2" y="493.4" />
+              <mxPoint x="891.6" y="493.4" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;" parent="1" source="SignaturePanel" target="Order" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="790.2" y="785.3" />
+              <mxPoint x="790.2" y="785.3" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

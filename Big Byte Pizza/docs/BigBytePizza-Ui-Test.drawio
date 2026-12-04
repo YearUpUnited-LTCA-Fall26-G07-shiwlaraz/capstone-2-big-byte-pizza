@@ -1,0 +1,380 @@
+<mxfile host="Electron" pages="3">
+  <diagram name="Core Architecture" id="page0">
+    <mxGraphModel dx="5156" dy="1888" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3579" pageHeight="1948" background="#081522" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Items" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#42E8E0;strokeWidth=2;fontColor=#E7F6FF;" value="&lt;b style=&quot;font-size:16px;color:#42E8E0&quot;&gt;«interface»&lt;br&gt;Items&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ getPrice(): double" vertex="1">
+          <mxGeometry height="98.80416000000001" width="248.30208" x="1611.7489600000001" y="1782.8979199999999" as="geometry" />
+        </mxCell>
+        <mxCell id="Product" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#42E8E0;strokeWidth=2;fontColor=#E7F6FF;" value="&lt;b style=&quot;font-size:16px;color:#42E8E0&quot;&gt;«abstract»&lt;br&gt;Product&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;- name: String&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ getName(): String&lt;br&gt;+ setName(name)&lt;br&gt;+ getPrice(): double" vertex="1">
+          <mxGeometry height="166.40208" width="248.30208" x="1611.7489600000001" y="1525.4989600000001" as="geometry" />
+        </mxCell>
+        <mxCell id="Pizza" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#FFAB59;strokeWidth=2;fontColor=#E7F6FF;" value="&lt;b style=&quot;font-size:16px;color:#FFAB59&quot;&gt;Pizza&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;- size: PizzaSize&lt;br&gt;- crust: Crust&lt;br&gt;- stuffedCrust: boolean&lt;br&gt;- toppings: List&lt;br&gt;- extraToppings: List&lt;br&gt;- sauces: List&lt;br&gt;- sides: List&lt;br&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ addTopping(topping)&lt;br&gt;+ addExtraTopping(topping)&lt;br&gt;+ removeTopping(topping)&lt;br&gt;+ addSauce(sauce)&lt;br&gt;+ addSide(side)&lt;br&gt;+ getPrice(): double" vertex="1">
+          <mxGeometry height="369.19584000000003" width="295.10208" x="2212.3489600000003" y="1077.0020800000002" as="geometry" />
+        </mxCell>
+        <mxCell id="Drink" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#FFAB59;strokeWidth=2;fontColor=#E7F6FF;" value="&lt;b style=&quot;font-size:16px;color:#FFAB59&quot;&gt;Drink&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;- size: String&lt;br&gt;- quantity: int&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ getQuantity(): int&lt;br&gt;+ getPrice(): double" vertex="1">
+          <mxGeometry height="144.30312" width="248.30208" x="1611.7489600000001" y="1189.4484400000001" as="geometry" />
+        </mxCell>
+        <mxCell id="Knots" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#FFAB59;strokeWidth=2;fontColor=#E7F6FF;" value="&lt;b style=&quot;font-size:16px;color:#FFAB59&quot;&gt;GarlicKnots&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;- quantity: int&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ getQuantity(): int&lt;br&gt;+ getPrice(): double" vertex="1">
+          <mxGeometry height="122.20416000000002" width="248.30208" x="1912.04896" y="1200.49792" as="geometry" />
+        </mxCell>
+        <mxCell id="Signature" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#FFAB59;strokeWidth=2;fontColor=#E7F6FF;" value="&lt;b style=&quot;font-size:16px;color:#FFAB59&quot;&gt;SignaturePizza&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ margherita(): SignaturePizza&lt;br&gt;+ veggie(): SignaturePizza" vertex="1">
+          <mxGeometry height="98.80416000000001" width="248.30208" x="2235.74896" y="887.1979200000001" as="geometry" />
+        </mxCell>
+        <mxCell id="OldTopping" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#42E8E0;strokeWidth=2;fontColor=#E7F6FF;" value="&lt;b style=&quot;font-size:16px;color:#42E8E0&quot;&gt;Topping (legacy class)&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;- name: String&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ getName(): String&lt;br&gt;+ setName(name)" vertex="1">
+          <mxGeometry height="122.20416000000002" width="248.30208" x="2074.54896" y="114.99792" as="geometry" />
+        </mxCell>
+        <mxCell id="Size" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#FFAB59;strokeWidth=2;fontColor=#E7F6FF;" value="&lt;b style=&quot;font-size:16px;color:#FFAB59&quot;&gt;«enum» PizzaSize&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;SMALL, MEDIUM, LARGE&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ getSize(): int&lt;br&gt;+ getPrice(): double" vertex="1">
+          <mxGeometry height="122.20416000000002" width="248.30208" x="1978.34896" y="1771.1979199999998" as="geometry" />
+        </mxCell>
+        <mxCell id="Crust" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#FFAB59;strokeWidth=2;fontColor=#E7F6FF;" value="&lt;b style=&quot;font-size:16px;color:#FFAB59&quot;&gt;«enum» Crust&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;THIN, REGULAR, THICK, CAULIFLOWER" vertex="1">
+          <mxGeometry height="76.699584" width="248.30208" x="2019.94896" y="1570.350208" as="geometry" />
+        </mxCell>
+        <mxCell id="Topping" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#FFAB59;strokeWidth=2;fontColor=#E7F6FF;" value="&lt;b style=&quot;font-size:16px;color:#FFAB59&quot;&gt;«enum» Topping&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;- name: String&lt;br&gt;- category: ToppingCategory&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ getPrice(size): double&lt;br&gt;+ getExtraPrice(size): double" vertex="1">
+          <mxGeometry height="144.30312" width="295.10208" x="2320.2489600000004" y="1536.54844" as="geometry" />
+        </mxCell>
+        <mxCell id="Category" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#FFAB59;strokeWidth=2;fontColor=#E7F6FF;" value="&lt;b style=&quot;font-size:16px;color:#FFAB59&quot;&gt;«enum» ToppingCategory&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;MEAT, CHEESE, REGULAR" vertex="1">
+          <mxGeometry height="76.699584" width="248.30208" x="2343.64896" y="1793.950208" as="geometry" />
+        </mxCell>
+        <mxCell id="Sauce" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#FFAB59;strokeWidth=2;fontColor=#E7F6FF;" value="&lt;b style=&quot;font-size:16px;color:#FFAB59&quot;&gt;«enum» Sauce&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;MARINARA, ALFREDO, PESTO, BBQ, BUFFALO, OLIVE_OIL" vertex="1">
+          <mxGeometry height="76.699584" width="248.30208" x="2667.34896" y="1570.350208" as="geometry" />
+        </mxCell>
+        <mxCell id="Side" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#FFAB59;strokeWidth=2;fontColor=#E7F6FF;" value="&lt;b style=&quot;font-size:16px;color:#FFAB59&quot;&gt;«enum» Side&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;RED_PEPPER, PARMESAN&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ getName(): String&lt;br&gt;+ getPrice(): double" vertex="1">
+          <mxGeometry height="122.20416000000002" width="248.30208" x="2967.64896" y="1547.59792" as="geometry" />
+        </mxCell>
+        <mxCell id="PizzaName" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#FFAB59;strokeWidth=2;fontColor=#E7F6FF;" value="&lt;b style=&quot;font-size:16px;color:#FFAB59&quot;&gt;«enum» PizzaName&lt;/b&gt;" vertex="1">
+          <mxGeometry height="75.400416" width="248.30208" x="2374.84896" y="138.399792" as="geometry" />
+        </mxCell>
+        <mxCell id="DrinkName" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#FFAB59;strokeWidth=2;fontColor=#E7F6FF;" value="&lt;b style=&quot;font-size:16px;color:#FFAB59&quot;&gt;«enum» DrinkName&lt;/b&gt;" vertex="1">
+          <mxGeometry height="75.400416" width="248.30208" x="2675.14896" y="138.399792" as="geometry" />
+        </mxCell>
+        <mxCell id="DrinkSize" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#FFAB59;strokeWidth=2;fontColor=#E7F6FF;" value="&lt;b style=&quot;font-size:16px;color:#FFAB59&quot;&gt;«enum» DrinkSize&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;SMALL, MEDIUM, LARGE&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ getPrice(): double" vertex="1">
+          <mxGeometry height="98.80416000000001" width="248.30208" x="2975.4489599999997" y="126.69791999999998" as="geometry" />
+        </mxCell>
+        <mxCell id="Order" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#42E8E0;strokeWidth=2;fontColor=#E7F6FF;" value="&lt;b style=&quot;font-size:16px;color:#42E8E0&quot;&gt;Order&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;- products: ArrayList&lt;br&gt;- localDateTime: LocalDateTime&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ addProduct(product)&lt;br&gt;+ removeProduct(product)&lt;br&gt;+ getProducts(): ArrayList&lt;br&gt;+ getTotalPrice(): double&lt;br&gt;+ clearOrder()" vertex="1">
+          <mxGeometry height="211.90104" width="295.10208" x="969.5489600000001" y="1155.64948" as="geometry" />
+        </mxCell>
+        <mxCell id="Receipt" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#42E8E0;strokeWidth=2;fontColor=#E7F6FF;" value="&lt;b style=&quot;font-size:16px;color:#42E8E0&quot;&gt;Receipt&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ showReceipt(order)&lt;br&gt;+ writeReceipt(order)&lt;br&gt;+ generateReceipt(order): String" vertex="1">
+          <mxGeometry height="122.20416000000002" width="248.30208" x="1401.14896" y="875.49792" as="geometry" />
+        </mxCell>
+        <mxCell id="Main" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#42E8E0;strokeWidth=2;fontColor=#E7F6FF;" value="&lt;b style=&quot;font-size:16px;color:#42E8E0&quot;&gt;Main&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ main(args)" vertex="1">
+          <mxGeometry height="76.699584" width="248.30208" x="1774.2489600000001" y="137.750208" as="geometry" />
+        </mxCell>
+        <mxCell id="Welcome" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#42E8E0;strokeWidth=2;fontColor=#E7F6FF;" value="&lt;b style=&quot;font-size:16px;color:#42E8E0&quot;&gt;Welcome&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ display()" vertex="1">
+          <mxGeometry height="76.699584" width="248.30208" x="1624.7489600000001" y="350.30020800000005" as="geometry" />
+        </mxCell>
+        <mxCell id="UI" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#42E8E0;strokeWidth=2;fontColor=#E7F6FF;" value="&lt;b style=&quot;font-size:16px;color:#42E8E0&quot;&gt;UserInterface&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;- order: Order&lt;br&gt;- custom: Custom&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ display()&lt;br&gt;+ startNewOrder()" vertex="1">
+          <mxGeometry height="144.30312" width="248.30208" x="1925.0489599999999" y="316.49844" as="geometry" />
+        </mxCell>
+        <mxCell id="Custom" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#42E8E0;strokeWidth=2;fontColor=#E7F6FF;" value="&lt;b style=&quot;font-size:16px;color:#42E8E0&quot;&gt;Custom&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;- order: Order&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ addPizza()&lt;br&gt;+ addDrink()&lt;br&gt;+ addGarlicKnots()&lt;br&gt;+ addSignaturePizza()&lt;br&gt;+ viewOrder()&lt;br&gt;+ removeItems()&lt;br&gt;+ checkOut(): boolean&lt;br&gt;+ customizeSignaturePizza(pizza)" vertex="1">
+          <mxGeometry height="256.09896000000003" width="295.10208" x="1901.6489599999998" y="540.10052" as="geometry" />
+        </mxCell>
+        <mxCell id="Console" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#42E8E0;strokeWidth=2;fontColor=#E7F6FF;" value="&lt;b style=&quot;font-size:16px;color:#42E8E0&quot;&gt;Console&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ promptForString(prompt): String&lt;br&gt;+ promptForInt(prompt): int&lt;br&gt;+ promptForDouble(prompt): double" vertex="1">
+          <mxGeometry height="122.20416000000002" width="248.30208" x="2536.04896" y="875.49792" as="geometry" />
+        </mxCell>
+        <mxCell id="e0" edge="1" parent="1" source="Pizza" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;endArrow=block;endFill=0;" target="Product">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="Drink" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;endArrow=block;endFill=0;" target="Product">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="Knots" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;endArrow=block;endFill=0;" target="Product">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="Signature" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;endArrow=block;endFill=0;" target="Pizza">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="Product" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;endArrow=block;endFill=0;dashed=1;" target="Items">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="Order" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;startArrow=diamond;startFill=0;endArrow=none;" target="Product">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="Pizza" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;" target="Size">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="Pizza" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;" target="Crust">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="Pizza" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;" target="Topping">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="Pizza" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;" target="Sauce">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="Pizza" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;" target="Side">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="Topping" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;" target="Category">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="Topping" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;" target="Size">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="Main" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;" target="Welcome">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" edge="1" parent="1" source="Main" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;" target="UI">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" edge="1" parent="1" source="Custom" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;" target="Console">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e16" edge="1" parent="1" source="UI" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;" target="Console">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e17" edge="1" parent="1" source="Custom" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;" target="Receipt">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e18" edge="1" parent="1" source="Receipt" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;" target="Order">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e19" edge="1" parent="1" source="Custom" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;" target="Signature">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e22" edge="1" parent="1" source="UI" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;" target="Order">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e23" edge="1" parent="1" source="UI" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;" target="Custom">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e24" edge="1" parent="1" source="Custom" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;" target="Order">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e39" edge="1" parent="1" source="Custom" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;" target="Pizza">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e40" edge="1" parent="1" source="Custom" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;" target="Drink">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e41" edge="1" parent="1" source="Custom" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;" target="Knots">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Console UML" id="page1">
+    <mxGraphModel grid="0" page="1" pageScale="1" pageWidth="1533" pageHeight="1925" background="#081522" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" vertex="1" value="BIG BYTE PIZZA  //  CONSOLE UML" style="text;html=1;align=left;fontFamily=Calibri;fontSize=32;fontStyle=1;fontColor=#E7F6FF;strokeColor=none;fillColor=none;">
+          <mxGeometry x="55" y="20" width="1423.5" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Main" parent="1" vertex="1" value="&lt;b style=&quot;font-size:16px;color:#42E8E0&quot;&gt;Main&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ main(args)" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#42E8E0;strokeWidth=2;fontColor=#E7F6FF;">
+          <mxGeometry x="516.49896" y="137.750208" width="248.30208" height="76.699584" as="geometry" />
+        </mxCell>
+        <mxCell id="Welcome" parent="1" vertex="1" value="&lt;b style=&quot;font-size:16px;color:#42E8E0&quot;&gt;Welcome&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ display()" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#42E8E0;strokeWidth=2;fontColor=#E7F6FF;">
+          <mxGeometry x="366.99896" y="350.30020800000005" width="248.30208" height="76.699584" as="geometry" />
+        </mxCell>
+        <mxCell id="UI" parent="1" vertex="1" value="&lt;b style=&quot;font-size:16px;color:#42E8E0&quot;&gt;UserInterface&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;- order: Order&lt;br&gt;- custom: Custom&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ display()&lt;br&gt;+ startNewOrder()" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#42E8E0;strokeWidth=2;fontColor=#E7F6FF;">
+          <mxGeometry x="667.2989600000001" y="316.49844" width="248.30208" height="144.30312" as="geometry" />
+        </mxCell>
+        <mxCell id="Custom" parent="1" vertex="1" value="&lt;b style=&quot;font-size:16px;color:#42E8E0&quot;&gt;Custom&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;- order: Order&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ addPizza()&lt;br&gt;+ addDrink()&lt;br&gt;+ addGarlicKnots()&lt;br&gt;+ addSignaturePizza()&lt;br&gt;+ viewOrder()&lt;br&gt;+ removeItems()&lt;br&gt;+ checkOut(): boolean&lt;br&gt;+ customizeSignaturePizza(pizza)" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#42E8E0;strokeWidth=2;fontColor=#E7F6FF;">
+          <mxGeometry x="643.89896" y="540.10052" width="295.10208" height="256.09896000000003" as="geometry" />
+        </mxCell>
+        <mxCell id="Console" parent="1" vertex="1" value="&lt;b style=&quot;font-size:16px;color:#42E8E0&quot;&gt;Console&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ promptForString(prompt): String&lt;br&gt;+ promptForInt(prompt): int&lt;br&gt;+ promptForDouble(prompt): double" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#42E8E0;strokeWidth=2;fontColor=#E7F6FF;">
+          <mxGeometry x="54.99896000000001" y="875.49792" width="248.30208" height="122.20416000000002" as="geometry" />
+        </mxCell>
+        <mxCell id="Items" parent="1" vertex="1" value="&lt;b style=&quot;font-size:16px;color:#42E8E0&quot;&gt;«interface»&lt;br&gt;Items&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ getPrice(): double" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#42E8E0;strokeWidth=2;fontColor=#E7F6FF;">
+          <mxGeometry x="732.2989600000001" y="1771.19792" width="248.30208" height="98.80416000000001" as="geometry" />
+        </mxCell>
+        <mxCell id="Product" parent="1" vertex="1" value="&lt;b style=&quot;font-size:16px;color:#42E8E0&quot;&gt;«abstract»&lt;br&gt;Product&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;- name: String&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ getName(): String&lt;br&gt;+ setName(name)&lt;br&gt;+ getPrice(): double" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#42E8E0;strokeWidth=2;fontColor=#E7F6FF;">
+          <mxGeometry x="732.2989600000001" y="1525.4989600000001" width="248.30208" height="166.40208" as="geometry" />
+        </mxCell>
+        <mxCell id="Pizza" parent="1" vertex="1" value="&lt;b style=&quot;font-size:16px;color:#FFAB59&quot;&gt;Pizza&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;- size: PizzaSize&lt;br&gt;- crust: Crust&lt;br&gt;- stuffedCrust: boolean&lt;br&gt;- toppings: List&lt;br&gt;- extraToppings: List&lt;br&gt;- sauces: List&lt;br&gt;- sides: List&lt;br&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ addTopping(topping)&lt;br&gt;+ addExtraTopping(topping)&lt;br&gt;+ removeTopping(topping)&lt;br&gt;+ addSauce(sauce)&lt;br&gt;+ addSide(side)&lt;br&gt;+ getPrice(): double" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#FFAB59;strokeWidth=2;fontColor=#E7F6FF;">
+          <mxGeometry x="235.69896" y="1077.0020800000002" width="295.10208" height="369.19584000000003" as="geometry" />
+        </mxCell>
+        <mxCell id="Drink" parent="1" vertex="1" value="&lt;b style=&quot;font-size:16px;color:#FFAB59&quot;&gt;Drink&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;- size: String&lt;br&gt;- quantity: int&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ getQuantity(): int&lt;br&gt;+ getPrice(): double" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#FFAB59;strokeWidth=2;fontColor=#E7F6FF;">
+          <mxGeometry x="582.7989600000001" y="1189.4484400000001" width="248.30208" height="144.30312" as="geometry" />
+        </mxCell>
+        <mxCell id="Knots" parent="1" vertex="1" value="&lt;b style=&quot;font-size:16px;color:#FFAB59&quot;&gt;GarlicKnots&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;- quantity: int&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ getQuantity(): int&lt;br&gt;+ getPrice(): double" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#FFAB59;strokeWidth=2;fontColor=#E7F6FF;">
+          <mxGeometry x="883.09896" y="1200.49792" width="248.30208" height="122.20416000000002" as="geometry" />
+        </mxCell>
+        <mxCell id="Signature" parent="1" vertex="1" value="&lt;b style=&quot;font-size:16px;color:#FFAB59&quot;&gt;SignaturePizza&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ margherita(): SignaturePizza&lt;br&gt;+ veggie(): SignaturePizza" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#FFAB59;strokeWidth=2;fontColor=#E7F6FF;">
+          <mxGeometry x="463.19896000000006" y="887.1979200000001" width="248.30208" height="98.80416000000001" as="geometry" />
+        </mxCell>
+        <mxCell id="OldTopping" parent="1" vertex="1" value="&lt;b style=&quot;font-size:16px;color:#42E8E0&quot;&gt;Topping (legacy class)&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;- name: String&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ getName(): String&lt;br&gt;+ setName(name)" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#42E8E0;strokeWidth=2;fontColor=#E7F6FF;">
+          <mxGeometry x="816.7989600000001" y="114.99792" width="248.30208" height="122.20416000000002" as="geometry" />
+        </mxCell>
+        <mxCell id="Order" parent="1" vertex="1" value="&lt;b style=&quot;font-size:16px;color:#42E8E0&quot;&gt;Order&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;- products: ArrayList&lt;br&gt;- localDateTime: LocalDateTime&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ addProduct(product)&lt;br&gt;+ removeProduct(product)&lt;br&gt;+ getProducts(): ArrayList&lt;br&gt;+ getTotalPrice(): double&lt;br&gt;+ clearOrder()" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#42E8E0;strokeWidth=2;fontColor=#E7F6FF;">
+          <mxGeometry x="1183.39896" y="1155.64948" width="295.10208" height="211.90104" as="geometry" />
+        </mxCell>
+        <mxCell id="Receipt" parent="1" vertex="1" value="&lt;b style=&quot;font-size:16px;color:#42E8E0&quot;&gt;Receipt&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ showReceipt(order)&lt;br&gt;+ writeReceipt(order)&lt;br&gt;+ generateReceipt(order): String" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#42E8E0;strokeWidth=2;fontColor=#E7F6FF;">
+          <mxGeometry x="1084.59896" y="875.49792" width="248.30208" height="122.20416000000002" as="geometry" />
+        </mxCell>
+        <mxCell id="e0" parent="1" edge="1" source="Pizza" target="Product" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;endArrow=block;endFill=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" parent="1" edge="1" source="Drink" target="Product" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;endArrow=block;endFill=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" parent="1" edge="1" source="Knots" target="Product" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;endArrow=block;endFill=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" parent="1" edge="1" source="Signature" target="Pizza" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;endArrow=block;endFill=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" parent="1" edge="1" source="Product" target="Items" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;endArrow=block;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" parent="1" edge="1" source="Order" target="Product" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;startArrow=diamond;startFill=0;endArrow=none;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" parent="1" edge="1" source="Main" target="Welcome" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" parent="1" edge="1" source="Main" target="UI" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" parent="1" edge="1" source="Custom" target="Console" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" parent="1" edge="1" source="UI" target="Console" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" parent="1" edge="1" source="Custom" target="Receipt" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" parent="1" edge="1" source="Receipt" target="Order" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" parent="1" edge="1" source="Custom" target="Signature" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" parent="1" edge="1" source="UI" target="Order" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" parent="1" edge="1" source="UI" target="Custom" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" parent="1" edge="1" source="Custom" target="Order" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e16" parent="1" edge="1" source="Custom" target="Pizza" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e17" parent="1" edge="1" source="Custom" target="Drink" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e18" parent="1" edge="1" source="Custom" target="Knots" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Enum UML" id="page3">
+    <mxGraphModel grid="0" page="1" pageScale="1" pageWidth="1939" pageHeight="1477" background="#081522" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" vertex="1" value="BIG BYTE PIZZA  //  ENUM UML" style="text;html=1;align=left;fontFamily=Calibri;fontSize=32;fontStyle=1;fontColor=#E7F6FF;strokeColor=none;fillColor=none;">
+          <mxGeometry x="55" y="20" width="1829.1000000000001" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Size" parent="1" vertex="1" value="&lt;b style=&quot;font-size:16px;color:#FFAB59&quot;&gt;«enum» PizzaSize&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;SMALL, MEDIUM, LARGE&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ getSize(): int&lt;br&gt;+ getPrice(): double" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#FFAB59;strokeWidth=2;fontColor=#E7F6FF;">
+          <mxGeometry x="1100.84896" y="1300.59792" width="248.30208" height="122.20416000000002" as="geometry" />
+        </mxCell>
+        <mxCell id="Crust" parent="1" vertex="1" value="&lt;b style=&quot;font-size:16px;color:#FFAB59&quot;&gt;«enum» Crust&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;THIN, REGULAR, THICK, CAULIFLOWER" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#FFAB59;strokeWidth=2;fontColor=#E7F6FF;">
+          <mxGeometry x="513.24896" y="1110.800208" width="248.30208" height="76.699584" as="geometry" />
+        </mxCell>
+        <mxCell id="Topping" parent="1" vertex="1" value="&lt;b style=&quot;font-size:16px;color:#FFAB59&quot;&gt;«enum» Topping&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;- name: String&lt;br&gt;- category: ToppingCategory&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ getPrice(size): double&lt;br&gt;+ getExtraPrice(size): double" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#FFAB59;strokeWidth=2;fontColor=#E7F6FF;">
+          <mxGeometry x="813.5489600000001" y="1076.99844" width="295.10208" height="144.30312" as="geometry" />
+        </mxCell>
+        <mxCell id="Category" parent="1" vertex="1" value="&lt;b style=&quot;font-size:16px;color:#FFAB59&quot;&gt;«enum» ToppingCategory&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;MEAT, CHEESE, REGULAR" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#FFAB59;strokeWidth=2;fontColor=#E7F6FF;">
+          <mxGeometry x="800.5489600000001" y="1323.350208" width="248.30208" height="76.699584" as="geometry" />
+        </mxCell>
+        <mxCell id="Sauce" parent="1" vertex="1" value="&lt;b style=&quot;font-size:16px;color:#FFAB59&quot;&gt;«enum» Sauce&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;MARINARA, ALFREDO, PESTO, BBQ, BUFFALO, OLIVE_OIL" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#FFAB59;strokeWidth=2;fontColor=#E7F6FF;">
+          <mxGeometry x="1568.84896" y="1110.800208" width="248.30208" height="76.699584" as="geometry" />
+        </mxCell>
+        <mxCell id="Side" parent="1" vertex="1" value="&lt;b style=&quot;font-size:16px;color:#FFAB59&quot;&gt;«enum» Side&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;RED_PEPPER, PARMESAN&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ getName(): String&lt;br&gt;+ getPrice(): double" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#FFAB59;strokeWidth=2;fontColor=#E7F6FF;">
+          <mxGeometry x="1268.54896" y="1088.04792" width="248.30208" height="122.20416000000002" as="geometry" />
+        </mxCell>
+        <mxCell id="PizzaName" parent="1" vertex="1" value="&lt;b style=&quot;font-size:16px;color:#FFAB59&quot;&gt;«enum» PizzaName&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#FFAB59;strokeWidth=2;fontColor=#E7F6FF;">
+          <mxGeometry x="94.64896000000002" y="462.099792" width="248.30208" height="75.400416" as="geometry" />
+        </mxCell>
+        <mxCell id="DrinkName" parent="1" vertex="1" value="&lt;b style=&quot;font-size:16px;color:#FFAB59&quot;&gt;«enum» DrinkName&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#FFAB59;strokeWidth=2;fontColor=#E7F6FF;">
+          <mxGeometry x="394.94896000000006" y="462.099792" width="248.30208" height="75.400416" as="geometry" />
+        </mxCell>
+        <mxCell id="DrinkSize" parent="1" vertex="1" value="&lt;b style=&quot;font-size:16px;color:#FFAB59&quot;&gt;«enum» DrinkSize&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;SMALL, MEDIUM, LARGE&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ getPrice(): double" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#FFAB59;strokeWidth=2;fontColor=#E7F6FF;">
+          <mxGeometry x="695.24896" y="450.39792" width="248.30208" height="98.80416000000001" as="geometry" />
+        </mxCell>
+        <mxCell id="Pizza" parent="1" vertex="1" value="&lt;b style=&quot;font-size:16px;color:#FFAB59&quot;&gt;Pizza&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;- size: PizzaSize&lt;br&gt;- crust: Crust&lt;br&gt;- stuffedCrust: boolean&lt;br&gt;- toppings: List&lt;br&gt;- extraToppings: List&lt;br&gt;- sauces: List&lt;br&gt;- sides: List&lt;br&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ addTopping(topping)&lt;br&gt;+ addExtraTopping(topping)&lt;br&gt;+ removeTopping(topping)&lt;br&gt;+ addSauce(sauce)&lt;br&gt;+ addSide(side)&lt;br&gt;+ getPrice(): double" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#FFAB59;strokeWidth=2;fontColor=#E7F6FF;">
+          <mxGeometry x="930.5489599999999" y="628.50208" width="295.10208" height="369.19584000000003" as="geometry" />
+        </mxCell>
+        <mxCell id="Custom" parent="1" vertex="1" value="&lt;b style=&quot;font-size:16px;color:#42E8E0&quot;&gt;Custom&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;- order: Order&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ addPizza()&lt;br&gt;+ addDrink()&lt;br&gt;+ addGarlicKnots()&lt;br&gt;+ addSignaturePizza()&lt;br&gt;+ viewOrder()&lt;br&gt;+ removeItems()&lt;br&gt;+ checkOut(): boolean&lt;br&gt;+ customizeSignaturePizza(pizza)" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#42E8E0;strokeWidth=2;fontColor=#E7F6FF;">
+          <mxGeometry x="821.34896" y="115.00052" width="295.10208" height="256.09896000000003" as="geometry" />
+        </mxCell>
+        <mxCell id="Signature" parent="1" vertex="1" value="&lt;b style=&quot;font-size:16px;color:#FFAB59&quot;&gt;SignaturePizza&lt;/b&gt;&lt;hr style=&quot;border:0;border-top:1px solid #475569;margin:6px 0;&quot;&gt;+ margherita(): SignaturePizza&lt;br&gt;+ veggie(): SignaturePizza" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=13;fontFamily=Calibri;fillColor=#102C3E;strokeColor=#FFAB59;strokeWidth=2;fontColor=#E7F6FF;">
+          <mxGeometry x="995.5489600000001" y="450.39792" width="248.30208" height="98.80416000000001" as="geometry" />
+        </mxCell>
+        <mxCell id="e0" parent="1" edge="1" source="Signature" target="Pizza" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;endArrow=block;endFill=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" parent="1" edge="1" source="Pizza" target="Size" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" parent="1" edge="1" source="Pizza" target="Crust" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" parent="1" edge="1" source="Pizza" target="Topping" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" parent="1" edge="1" source="Pizza" target="Sauce" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" parent="1" edge="1" source="Pizza" target="Side" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" parent="1" edge="1" source="Topping" target="Category" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" parent="1" edge="1" source="Topping" target="Size" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" parent="1" edge="1" source="Custom" target="PizzaName" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" parent="1" edge="1" source="Custom" target="DrinkName" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" parent="1" edge="1" source="Custom" target="DrinkSize" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" parent="1" edge="1" source="Custom" target="Signature" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" parent="1" edge="1" source="Custom" target="Pizza" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e19" parent="1" edge="1" source="Signature" target="Size" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e20" parent="1" edge="1" source="Signature" target="Crust" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e21" parent="1" edge="1" source="Signature" target="Topping" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e22" parent="1" edge="1" source="Signature" target="Sauce" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e23" parent="1" edge="1" source="Custom" target="Size" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e24" parent="1" edge="1" source="Custom" target="Crust" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e25" parent="1" edge="1" source="Custom" target="Topping" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e26" parent="1" edge="1" source="Custom" target="Sauce" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e27" parent="1" edge="1" source="Custom" target="Side" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#83C7D7;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

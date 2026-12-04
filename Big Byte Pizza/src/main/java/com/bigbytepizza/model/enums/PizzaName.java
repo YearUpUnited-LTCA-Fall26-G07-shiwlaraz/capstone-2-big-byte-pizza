@@ -1,0 +1,8 @@
+package com.bigbytepizza.model.enums;
+
+public enum PizzaName {
+    CHEESE, PEPPERONI, MARGHERITA, HAWAIIAN,
+    MEAT_LOVERS, BBQ_CHICKEN, BUFFALO_CHICKEN, VEGGIE_LOVERS,
+    SUPREME, FOUR_CHEESE, BIG_BYTE_SPECIAL, CUSTOM;
+
+}

@@ -2,7 +2,7 @@
 
 **Big Flavors. Every Byte.**
 
-Big Byte Pizza is my second Capstone project at Year Up United. The purpose of this project is to create a pizza ordering application using the Java and OOP concepts that I learned throughout the program.
+Big Byte Pizza is my second Capstone project. The purpose of this project is to create a pizza ordering application using the Java and OOP concepts that I learned throughout the program.
 
 Customers can build their own pizza, choose different toppings, order drinks and garlic knots, and receive a receipt after completing their order.
 

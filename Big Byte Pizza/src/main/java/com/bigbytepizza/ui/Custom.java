@@ -49,8 +49,9 @@ public class Custom {
             System.out.print((i + 1) + "." + crusts[i] + " ");
         }
         int crustChoice = Console.promptForInt("\nSelect your crust: ");
-        if (choice < 1 || crustChoice > crusts.length) {
-            System.out.println("Invalid Selection");return;
+        if (crustChoice < 1 || crustChoice > crusts.length) {
+            System.out.println("Invalid crust selection!");
+            return;
         }
         Crust crust = crusts[crustChoice -1];
         System.out.println("Selected crust: " + crust);
@@ -86,7 +87,6 @@ public class Custom {
         if (sideChoice.equalsIgnoreCase("Y")) {
             addSides(pizza);
         }
-        System.out.printf("Pizza price: $%.2f%n", pizza.getPrice());
         System.out.printf("Pizza price: $%.2f%n", pizza.getPrice());
         String addChoice = Console.promptForString("Would you like to add the pizza to the order? Y/N");
         System.out.println(RED + "================================" + RESET);

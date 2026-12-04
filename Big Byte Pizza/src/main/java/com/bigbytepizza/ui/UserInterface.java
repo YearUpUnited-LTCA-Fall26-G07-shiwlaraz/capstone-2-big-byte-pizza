@@ -48,6 +48,7 @@ public class UserInterface {
         custom = new Custom(order);
 
         while (true) {
+            custom.viewOrder();
             System.out.println(RED + "\n================================" + RESET);
             System.out.println(BOLD + YELLOW + "        START NEW ORDER" + RESET);
             System.out.println(RED + "================================" + RESET);

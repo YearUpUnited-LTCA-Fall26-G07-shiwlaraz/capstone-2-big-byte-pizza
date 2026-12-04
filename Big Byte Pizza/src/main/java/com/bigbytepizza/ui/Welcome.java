@@ -13,7 +13,7 @@ public class Welcome {
         System.out.println(YELLOW + BOLD + """
                  ==========================================
                             BIG BYTE PIZZA
-                     Big Flavors. Every Byte.
+                        Big Flavors. Every Byte.
                  ==========================================
                 """ + RESET);
 
@@ -35,17 +35,13 @@ public class Welcome {
                 "       Welcome to Big Byte Pizza!" + RESET);
 
         System.out.println(YELLOW +
-                "Fresh Ingredients | Hot Pizza | Happy Customers"
+                "      Hot Pizza | Happy Customers"
                 + RESET);
 
         System.out.println(RED +
                 "=========================================="
                 + RESET);
 
-        System.out.println(GREEN + "[1] Start New Order" + RESET);
-        System.out.println(YELLOW + "[2] View Pizza Menu" + RESET);
-        System.out.println(CYAN + "[3] About Us" + RESET);
-        System.out.println(RED + "[0] Exit Application" + RESET);
 
         System.out.println("------------------------------------------");
         System.out.print("Enter your choice: ");
